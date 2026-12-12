@@ -1,4 +1,18 @@
-# Price Tracker Bot
+<div align="center">
+
+# DropHawk · Price Tracker
+
+**Бот-уведомления, когда цена крипты или NFT пересекает твой порог**
+
+![Python](https://img.shields.io/badge/Python%203.11+-3776AB?logo=python&logoColor=white)
+![aiogram 3](https://img.shields.io/badge/aiogram%203-2CA5E0?logo=telegram&logoColor=white)
+![aiohttp](https://img.shields.io/badge/aiohttp-2C5BB4?logo=aiohttp&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white)
+![License: MIT](https://img.shields.io/badge/license-MIT-green)
+
+</div>
+
+## О проекте
 
 Telegram-бот, который следит за ценой и пишет пользователю, когда она пересекает
 заданный им порог. Фаза 1: криптовалюта (+ floor NFT-подарков, когда подтвердишь

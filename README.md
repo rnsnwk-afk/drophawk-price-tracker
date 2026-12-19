@@ -1,24 +1,28 @@
-<div align="center">
+<p align="center">
+  <picture>
+    <source media="(max-width: 576px)" srcset="docs/readme/compact.svg">
+    <img src="docs/readme/cover.svg" width="100%" alt="DropHawk · Price Tracker — Уведомления о ценах">
+  </picture>
+</p>
 
-# DropHawk · Price Tracker
+<p align="center">
+  <a href="#start"><img src="docs/readme/start-gold.svg" alt="Запуск" width="112"></a> &nbsp;
+  <a href="https://github.com/rnsnwk-afk/drophawk-price-tracker/archive/refs/heads/main.zip"><img src="docs/readme/zip.svg" alt="Скачать ZIP" width="147"></a>
+</p>
 
-**Бот-уведомления, когда цена крипты или NFT пересекает твой порог**
+<p align="center"><strong>Бот-уведомления, когда цена крипты или NFT пересекает твой порог</strong></p>
 
-![Python](https://img.shields.io/badge/Python%203.11+-3776AB?logo=python&logoColor=white)
-![aiogram 3](https://img.shields.io/badge/aiogram%203-2CA5E0?logo=telegram&logoColor=white)
-![aiohttp](https://img.shields.io/badge/aiohttp-2C5BB4?logo=aiohttp&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white)
-![License: MIT](https://img.shields.io/badge/license-MIT-green)
+<p align="center"><sub>Python · aiogram 3 · aiohttp · SQLite · <a href="LICENSE">View and Reference License</a></sub></p>
 
-</div>
-
-## О проекте
+## <a><img src="docs/readme/chart.svg" width="35" alt="" align="absmiddle"></a>О проекте
 
 Telegram-бот, который следит за ценой и пишет пользователю, когда она пересекает
 заданный им порог. Фаза 1: криптовалюта (+ floor NFT-подарков, когда подтвердишь
 источник данных). Русский и английский из коробки.
 
-## Запуск
+<a id="start"></a>
+
+## <a><img src="docs/readme/terminal.svg" width="35" alt="" align="absmiddle"></a>Запуск
 
 ```bash
 python3 -m venv .venv && source .venv/bin/activate
@@ -147,4 +151,8 @@ Premium у премиума тоже с потолком, а не «безлим
 
 ---
 
-<p align="center">Автор: <b>severom</b> · нужен похожий бот? Пишите в Telegram <a href="https://t.me/cunemu"><b>@cunemu</b></a></p>
+<p align="center">
+  <a href="https://t.me/cunemu"><img src="docs/readme/dm-gold.svg" alt="Написать в Telegram" width="222"></a>
+</p>
+
+[Портфолио severom](https://github.com/rnsnwk-afk) · [Лицензия](LICENSE)

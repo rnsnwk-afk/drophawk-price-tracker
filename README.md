@@ -39,7 +39,7 @@ python main.py
 
 БД создастся сама при первом старте. Больше ничего не нужно.
 
-## Архитектура: три решения, на которых всё держится
+## <a><img src="docs/readme/book.svg" width="35" alt="" align="absmiddle"></a>Архитектура: три решения, на которых всё держится
 
 **1. Опрос по уникальному множеству активов, а не по трекерам.**
 `PriceWorker` берёт `SELECT DISTINCT asset_id FROM trackers`, а не список
@@ -60,7 +60,7 @@ python main.py
 (`services/sender.py`), потому что одно движение цены может удовлетворить сотни
 трекеров разом и положить бота в 429.
 
-## Как добавить следующую вертикаль
+## <a><img src="docs/readme/book.svg" width="35" alt="" align="absmiddle"></a>Как добавить следующую вертикаль
 
 Ничего, кроме нового класса, трогать не нужно — ни воркер, ни матчер, ни
 хендлеры не знают названий провайдеров.
@@ -97,7 +97,7 @@ class MarketplaceProvider(PriceProvider):
 актив за HTTP-запрос, упрётся в rate limit при первом же росте, поэтому
 батчинг вынесен в контракт интерфейса, а не оставлен на совесть реализации.
 
-## Что нужно доделать перед вертикалью подарков
+## <a><img src="docs/readme/gift.svg" width="35" alt="" align="absmiddle"></a>Что нужно доделать перед вертикалью подарков
 
 `providers/gifts.py` намеренно выключен (`GIFTS_API_BASE` пустой). У маркетплейсов
 подарков нет документированного публичного price API, поэтому:
@@ -113,7 +113,7 @@ class MarketplaceProvider(PriceProvider):
 рамках чтения публичных данных. Наследуйся от `GiftsProvider` и переопредели
 `fetch_prices`.
 
-## Тарифы
+## <a><img src="docs/readme/tag.svg" width="35" alt="" align="absmiddle"></a>Тарифы
 
 Задаются в `config.py`, класс `Limits`:
 
@@ -128,7 +128,7 @@ class MarketplaceProvider(PriceProvider):
 Premium у премиума тоже с потолком, а не «безлимит»: без него один пользователь
 выедает бюджет API у всех остальных.
 
-## Про Telegram Stars
+## <a><img src="docs/readme/star.svg" width="35" alt="" align="absmiddle"></a>Про Telegram Stars
 
 - Цифровые товары внутри Telegram продаются только за Stars (`currency="XTR"`),
   `provider_token` остаётся пустым.
@@ -139,7 +139,7 @@ Premium у премиума тоже с потолком, а не «безлим
 - Вывод: минимум 1000 Stars и 21 день удержания. Первые деньги ты увидишь не
   сразу — закладывай это в планы.
 
-## Дальше
+## <a><img src="docs/readme/book.svg" width="35" alt="" align="absmiddle"></a>Дальше
 
 - Вебхуки вместо polling — правится только `main.py`, когда перерастёшь один процесс.
 - FSM уже переехал из `MemoryStorage` в `SQLiteStorage` (`db/fsm.py`) —
@@ -147,7 +147,7 @@ Premium у премиума тоже с потолком, а не «безлим
 - SQLite → Postgres: запросы писаны на обычном SQL, но `RETURNING` и
   `ON CONFLICT` есть в обоих, так что переезд — это замена слоя подключения.
 
-## Лицензия
+## <a><img src="docs/readme/scroll.svg" width="35" alt="" align="absmiddle"></a>Лицензия
 
 Проект опубликован по лицензии **View and Reference License**. Код можно
 просматривать и изучать для личных некоммерческих образовательных целей.
